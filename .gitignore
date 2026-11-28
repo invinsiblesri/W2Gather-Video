@@ -1,0 +1,23 @@
+﻿# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local config
+local.properties
+
+# Heap dumps / logs
+*.hprof
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
